@@ -9,6 +9,9 @@ A simple application for managing student and lecturer information. I built it
 to practise desktop application development and apply what I was learning at
 the time.
 
+Full write-up, with screenshots and more context, in my portfolio:
+https://archive.topman.com.np/portfolios/2/student-and-lecturer-management-system-using-vbnet-and-sql-server-express-2012
+
 ## Technology
 
 - VB.NET
